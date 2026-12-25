@@ -2,7 +2,7 @@ import React from "react";
 import { Spotlight } from "./ui/Spotlight";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
 import MagicButton from "./ui/MagicButton";
-import { FaLocationArrow } from "react-icons/fa";
+import { FaDownload, FaLocationArrow } from "react-icons/fa";
 
 const Hero = () => {
   return (
@@ -33,13 +33,25 @@ const Hero = () => {
             words="I'm Firyal, a Software Engineer (Front End)"
           />
 
-          <a href="#projects">
-            <MagicButton
-              title="Show my Work"
-              icon={<FaLocationArrow />}
-              position="right"
-            />
-          </a>
+          <div className="flex flex-col md:flex-row items-center md:gap-4 w-full md:w-auto justify-center">
+            <a href="#projects">
+              <MagicButton
+                title="Show my Work"
+                icon={<FaLocationArrow />}
+                position="right"
+              />
+            </a>
+            <a
+              href="/firyal-huwaida-fauzi-cv.pdf"
+              download="Firyal-Huwaida-Fauzi-CV.pdf"
+            >
+              <MagicButton
+                title="Download CV"
+                icon={<FaDownload />}
+                position="right"
+              />
+            </a>
+          </div>
         </div>
       </div>
     </div>

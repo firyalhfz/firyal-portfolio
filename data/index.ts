@@ -42,8 +42,8 @@ export const gridItems = [
 
   {
     id: 5,
-    title: "With 2 years of experiences",
-    description: "Developing dynamic and seamless Website",
+    title: "With 4+ years of experience",
+    description: "Building web apps, dashboards & internal tools",
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
     titleClassName: "justify-center md:justify-start lg:justify-center",
@@ -62,9 +62,88 @@ export const gridItems = [
   },
 ];
 
-export const projects = [
+type Project = {
+  id: number;
+  title: string;
+  des: string;
+  img: string;
+  iconLists: string[];
+  place: string;
+  link?: string;
+};
+
+export const projects: Project[] = [
   {
     id: 1,
+    title: "Absensi",
+    des: "Smart employee attendance & HR management workspace for RFID-based check-in. Features role-based admin and employee dashboards, leave management, attendance history with CSV export, employee & RFID card management, and an ESP32 IoT endpoint with device heartbeat and in-app card scanner simulator.",
+    img: "/absensi.png",
+    iconLists: [
+      "/next.svg",
+      "/ts.svg",
+      "/tail.svg",
+      "/postgres.svg",
+      "/prisma.svg",
+    ],
+    link: "https://absensi-website-eight.vercel.app/",
+    place: "Personal Project",
+  },
+  {
+    id: 2,
+    title: "LifeOS",
+    des: "A cozy life-simulation PWA that turns real life into a game: quest board with subtasks and carry-over, calendar, habits with streaks, wallet with budgets & savings goals, journal, inventory, and statistics — with a pixel village dashboard and an installable offline-ready app.",
+    img: "/lifeos.png",
+    iconLists: [
+      "/next.svg",
+      "/ts.svg",
+      "/tail.svg",
+      "/node.svg",
+      "/postgres.svg",
+      "/prisma.svg",
+    ],
+    link: "https://lifeos-web-murex.vercel.app/",
+    place: "Personal Project",
+  },
+  {
+    id: 3,
+    title: "Umrohin.id",
+    des: "A user-friendly platform showcasing Umrah packages, guiding Ustadz profiles, promotions, and an easy-to-use Umrah booking system. Designed to provide comprehensive information and simplify the booking process for a seamless Umrah experience",
+    img: "/umrohin.svg",
+    iconLists: [
+      "/next.svg",
+      "/tail.svg",
+      "/ts.svg",
+      "/antdesign.svg",
+      "/git.svg",
+    ],
+    link: "https://umrohin.co.id/",
+    place: "Umrohin.id",
+  },
+  {
+    id: 4,
+    title: "Laundry Ciloa",
+    des: "Landing page that provides comprehensive information about laundry services, step-by-step guide on how to place an order. Designed for convenience, it allows customers to effortlessly access service details, pricing, and order their laundry services online with ease",
+    img: "/laundryciloa.png",
+    iconLists: ["/next.svg", "/tail.svg", "/js.png", "/git.svg", "/c.svg"],
+    link: "https://laundry-web-five.vercel.app/",
+    place: "Freelance",
+  },
+  {
+    id: 5,
+    title: "Teman Cuan",
+    des: "Teman Cuan Admin Dashboard: A specialized tool for managing a social network website, designed to foster genuine interactions and relationships among users. It enables administrators to efficiently oversee user activities, content, and engagement to ensure a thriving online community",
+    img: "/temancuanreal.jpg",
+    iconLists: [
+      "/next.svg",
+      "/tail.svg",
+      "/ts.svg",
+      "/antdesign.svg",
+      "/gitlab.png",
+    ],
+    place: "TemanCuan",
+  },
+  {
+    id: 6,
     title: "EventBro APMF 2022",
     des: "Admin Dashboard for managing the APMF 2022 event: scheduling, sponsors, banners, speakers, exhibitors, attendee registration, and more. It streamlines event logistics, ensuring efficient coordination and a successful, smooth event experience",
     img: "/eventbroreal.png",
@@ -78,7 +157,7 @@ export const projects = [
     place: "Kodingworks",
   },
   {
-    id: 2,
+    id: 7,
     title: "Dashboard Admin HaiDafam",
     des: "A comprehensive tool for managing hotel operations, withdrawal transactions, top-up activities, hotels, membership, reservations, and services. It enables administrators to efficiently monitor and optimize all hotel processes effectively.",
     img: "/haidafamreal.png",
@@ -92,7 +171,7 @@ export const projects = [
     place: "Pesan.io",
   },
   {
-    id: 3,
+    id: 8,
     title: "Dashboard Admin Haifood",
     des: "A platform for managing food delivery operations, including promotions, food categories, food products, restaurants, and more. Designed to enhance efficiency, it allows administrators to oversee and optimize the entire food delivery process seamlessly",
     img: "/haifoodreal.jpg",
@@ -105,59 +184,50 @@ export const projects = [
     ],
     place: "Haitoko",
   },
-  {
-    id: 4,
-    title: "Laundry Ciloa",
-    des: "Landing page that provides comprehensive information about laundry services, step-by-step guide on how to place an order. Designed for convenience, it allows customers to effortlessly access service details, pricing, and order their laundry services online with ease",
-    img: "/laundryciloa.png",
-    iconLists: ["/next.svg", "/tail.svg", "/js.png", "/git.svg", "/c.svg"],
-    link: "https://laundry-web-five.vercel.app/",
-    place: "Freelance",
-  },
-  {
-    id: 5,
-    title: "Umroh.in",
-    des: "A user-friendly platform showcasing Umrah packages, guiding Ustadz profiles, promotions, and an easy-to-use Umrah booking system. Designed to provide comprehensive information and simplify the booking process for a seamless Umrah experience",
-    img: "/umrohin.svg",
-    iconLists: [
-      "/next.svg",
-      "/tail.svg",
-      "/ts.svg",
-      "/antdesign.svg",
-      "/git.svg",
-    ],
-    link: "https://umrohin.co.id/",
-    place: "umroh.in",
-  },
-  {
-    id: 6,
-    title: "Teman Cuan",
-    des: "Teman Cuan Admin Dashboard: A specialized tool for managing a social network website, designed to foster genuine interactions and relationships among users. It enables administrators to efficiently oversee user activities, content, and engagement to ensure a thriving online community",
-    img: "/temancuanreal.jpg",
-    iconLists: [
-      "/next.svg",
-      "/tail.svg",
-      "/ts.svg",
-      "/antdesign.svg",
-      "/gitlab.png",
-    ],
-    place: "TemanCuan",
-  },
 ];
 
 export const experiences = [
   {
     id: 1,
-    title: "Freelance Software Engineer",
-    company: "Self-employed · Bandung",
-    duration: "Jan 2024 - Present",
+    title: "Software Development Quality Assurance",
+    company: "LG Electronics Indonesia",
+    duration: "Oct 2024 - Present",
     responsibilities: [
-      "Created a responsive website landing page for a laundry service using Next.js 13 and Tailwind CSS. The site includes features such as services, price list, company information, contact details, ordering instructions, and FAQs",
+      "Perform software quality assurance and functional testing for LG Smart TV products before mass production across global markets (Brazil, Korea, UK, Asia, China), validating software features, system behavior, and UI functionality with 100+ test cases per day.",
+      "Identify, reproduce, document, and track software and UI defects in collaboration with development and engineering teams.",
+      "Build and maintain internal full-stack web apps using Next.js, TypeScript, Tailwind CSS, Node.js, PostgreSQL, and Prisma: a Software Team Management dashboard for tracking team tasks, a Life Aging system for long-running/high-cycle TV life testing, and a TV Set Management tool for tracking TV unit locations across test environments.",
+      "Integrate REST APIs to retrieve and manage testing data, improving information accessibility and reducing manual tracking processes.",
     ],
-    skills: ["Next.js", "JavaScript", "Tailwind CSS", "Front-end Development"],
+    skills: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Prisma",
+      "QA Testing",
+    ],
   },
   {
     id: 2,
+    title: "Freelance Software Engineer",
+    company: "Self-employed · Remote",
+    duration: "Jun 2023 - Feb 2025",
+    responsibilities: [
+      "Developed and maintained responsive web applications and landing pages for multiple clients using Next.js, React.js, SvelteKit, TypeScript, Tailwind CSS, and REST APIs.",
+      "Built Andieni (SvelteKit, Tailwind CSS), an administrative dashboard for document management workflows including disposition signatures, manuscript management, and approver settings.",
+      "Built Umrohin.id (Next.js, Tailwind CSS), a responsive Umrah booking platform, integrating REST APIs to display Umrah packages, Ustadz profiles, agencies, facilities, and categories.",
+      "Integrated frontend applications with backend APIs and collaborated with backend developers to deliver end-to-end features, while improving UI/UX, responsiveness, and performance across devices.",
+    ],
+    skills: [
+      "Next.js",
+      "SvelteKit",
+      "TypeScript",
+      "Tailwind CSS",
+      "REST API",
+    ],
+  },
+  {
+    id: 3,
     title: "Part Time Software Engineer",
     company: "Umrohin.Id · Bandung",
     duration: "Nov 2023 - Dec 2023",
@@ -167,7 +237,7 @@ export const experiences = [
     skills: ["Front-end Development", "Tailwind CSS", "TypeScript", "Next.js"],
   },
   {
-    id: 3,
+    id: 4,
     title: "Freelance Software Engineer",
     company: "Teman Cuan · Remote",
     duration: "Apr 2023 - Aug 2023",
@@ -184,7 +254,7 @@ export const experiences = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     title: "Full Time Software Engineer",
     company: "Haitoko · Semarang",
     duration: "Oct 2022 - Mar 2023",
@@ -201,7 +271,7 @@ export const experiences = [
     ],
   },
   {
-    id: 5,
+    id: 6,
     title: "Full Time Software Engineer",
     company: "KodingWorks · Semarang",
     duration: "May 2022 - Mar 2023",
@@ -218,7 +288,7 @@ export const experiences = [
     ],
   },
   {
-    id: 6,
+    id: 7,
     title: "Internship Software Engineer",
     company: "Kodingworks · Semarang",
     duration: "Feb 2022 - Apr 2022",
@@ -228,11 +298,10 @@ export const experiences = [
     skills: ["Material-UI", "React.js", "JavaScript"],
   },
   {
-    id: 7,
+    id: 8,
     title: "Full Time IT Mentor",
     company: "IDN Boarding School · Bogor",
     duration: "Jun 2020 - Dec 2021",
-    location: "Bogor, West Java, Indonesia · On-site",
     responsibilities: [
       "Developed some projects including Ojek Online, News, Absensi Apps, and a Food Website, integrating APIs like CRUD and Google Maps, employing MVVM design patterns. Additionally, I instructed vocational high school and college students in Android and Website development, covering Kotlin, Laravel, JavaScript, MySQL, PHP, Firebase, and API implementation.",
     ],
@@ -247,11 +316,10 @@ export const experiences = [
     ],
   },
   {
-    id: 8,
+    id: 9,
     title: "Internship Android Developer",
     company: "Kazee · Bandung",
     duration: "Oct 2019 - Dec 2019",
-    location: "Bandung, West Java, Indonesia · On-site",
     responsibilities: [
       "Work collaborate with team as intern, Create project Waktoo App, Attendance management apps.",
     ],
@@ -259,16 +327,48 @@ export const experiences = [
   },
 ];
 
-export const services = [
+export const education = [
   {
     id: 1,
-    title: "Front End Engineer",
-    desc: "I proficiently craft dynamic web interfaces utilizing modern frameworks such as React.js and Next.js, ensuring seamless user experiences across various platforms",
+    school: "President University",
+    degree: "Bachelor's Degree in Informatics Engineering",
+    period: "Sep 2026 - Present",
+    note: "Evening Program",
   },
   {
     id: 2,
-    title: "UI Engineer",
-    desc: "I proficiently convert Figma designs into responsive HTML and CSS code. With experience in implementing designs into functional code. I'm ready to help bring your design vision to life",
+    school: "GitsAcademy × Gits ID × SMKDEV",
+    degree: "Full-Stack Development Bootcamp",
+    period: "2024",
+    note: "Frontend, Backend & FlutterFlow — Most Valued Participant (MVP)",
+  },
+  {
+    id: 3,
+    school: "IDN Boarding School Bogor",
+    degree: "Software Engineering",
+    period: "2017 - 2020",
+    note: "",
+  },
+];
+
+export const achievements = [
+  "First Winner — Setsail Business Model Competition, 2026",
+  "Most Valued Participant — GitsAcademy Bootcamp, 2024",
+  "Runner-up — Techcomfest National Competition, Polines, 2020",
+  "Runner-up — Techcomfest National Competition, Polines, 2019",
+  "Top 5 — Hackartini DSC Jakarta, 2018",
+];
+
+export const services = [
+  {
+    id: 1,
+    title: "Frontend Engineer",
+    desc: "I build responsive, high-performance web interfaces with React.js, Next.js, SvelteKit, TypeScript, and Tailwind CSS — focused on smooth user experience across all devices",
+  },
+  {
+    id: 2,
+    title: "Full-Stack Engineer",
+    desc: "I ship end-to-end features with Next.js, Node.js, PostgreSQL, and Prisma — from REST API integration and data modeling to dashboards and internal tools",
   },
   {
     id: 3,

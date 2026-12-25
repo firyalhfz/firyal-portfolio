@@ -1,6 +1,11 @@
 import { FloatingNav } from "./ui/FloatingNav";
 import { FaHome } from "react-icons/fa";
-import { FaHandHoldingHeart, FaMessage, FaUser } from "react-icons/fa6";
+import {
+  FaGraduationCap,
+  FaHandHoldingHeart,
+  FaMessage,
+  FaUser,
+} from "react-icons/fa6";
 import { MdOutlineWork } from "react-icons/md";
 import { BsLaptopFill } from "react-icons/bs";
 
@@ -23,13 +28,20 @@ export function NavBar() {
         <BsLaptopFill className="h-4 w-4 text-neutral-500 dark:text-white" />
       ),
     },
-    // {
-    //   name: "Experiences",
-    //   link: "#experiences",
-    //   icon: (
-    //     <MdOutlineWork className="h-4 w-4 text-neutral-500 dark:text-white" />
-    //   ),
-    // },
+    {
+      name: "Experiences",
+      link: "#experiences",
+      icon: (
+        <MdOutlineWork className="h-4 w-4 text-neutral-500 dark:text-white" />
+      ),
+    },
+    {
+      name: "Education",
+      link: "#education",
+      icon: (
+        <FaGraduationCap className="h-4 w-4 text-neutral-500 dark:text-white" />
+      ),
+    },
     {
       name: "Services",
       link: "#services",

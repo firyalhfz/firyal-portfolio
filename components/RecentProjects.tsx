@@ -22,8 +22,8 @@ const RecentProjects = () => {
               <div className="relative flex items-center justify-center sm:w-96 w-[80vw] overflow-hidden h-[30vh] mb-10">
                 <img
                   src={item.img}
-                  alt="cover"
-                  className="relative w-full h-full overflow-hidden rounded-md"
+                  alt={item.title}
+                  className="relative w-full h-full overflow-hidden rounded-md object-cover"
                 />
               </div>
 
@@ -55,9 +55,9 @@ const RecentProjects = () => {
                     </div>
                   ))}
                 </div>
-                {(item.id === 4 || item.id === 5) && (
+                {item.link && (
                   <div
-                    className="flex justify-center items-center"
+                    className="flex justify-center items-center cursor-pointer"
                     onClick={() => window.open(`${item.link}`, "_blank")}
                   >
                     <p className="flex lg:text-xl md:text-xs text-sm text-purple">
