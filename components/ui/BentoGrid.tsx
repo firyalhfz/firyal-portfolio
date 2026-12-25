@@ -5,9 +5,8 @@ import { cn } from "@/utils/cn";
 import { BackgroundGradientAnimation } from "./GradientBg";
 import { GlobeDemo } from "./GridGlobe";
 import MagicButton from "./MagicButton";
-import { useState } from "react";
-import Lottie from "react-lottie";
-import animationData from "@/data/confetti.json";
+import { useEffect, useState } from "react";
+import ConfettiLottie from "./ConfettiLottie";
 
 export const BentoGrid = ({
   className,
@@ -47,22 +46,18 @@ export const BentoGridItem = ({
   spareImg?: string;
   img?: string;
 }) => {
-  const leftLists = ["ReactJS", "JavaScript", "Typescript"];
-  const rightLists = ["NextJS", "ReactJS", "Javascript"];
+  const leftLists = ["ReactJS", "TypeScript", "NextJS", "Tailwind"];
+  const rightLists = ["NodeJS", "PostgreSQL", "Prisma", "SvelteKit"];
 
   const [copied, setCopied] = useState(false);
+  const [mounted, setMounted] = useState(false);
 
-  const defaultOptions = {
-    loop: copied,
-    autoplay: copied,
-    animationData: animationData,
-    rendererSettings: {
-      preserveAspectRatio: "xMidYMid slice",
-    },
-  };
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const handleCopy = () => {
-    const text = "firyalhuwaidaa@gmail.com";
+    const text = "firyalhuwaida@gmail.com";
     navigator.clipboard.writeText(text);
     setCopied(true);
   };
@@ -133,10 +128,8 @@ export const BentoGridItem = ({
                     {item}
                   </span>
                 ))}
-                <span className="py-2 lg:py-4 lg:px-3 px-3 rounded-lg text-center bg-[#10132E]"></span>
               </div>
               <div className="flex flex-col gap-3 md:gap-3 lg:gap-8">
-                <span className="py-2 lg:py-4 lg:px-3 px-3 rounded-lg text-center bg-[#10132E]"></span>
                 {rightLists.map((item, i) => (
                   <span
                     key={i}
@@ -155,16 +148,7 @@ export const BentoGridItem = ({
                   copied ? "block" : "block"
                 }`}
               >
-                <Lottie
-                  options={{
-                    loop: copied,
-                    autoplay: copied,
-                    animationData,
-                    rendererSettings: {
-                      preserveAspectRatio: "xMidYMid slice",
-                    },
-                  }}
-                />
+                {mounted && <ConfettiLottie copied={copied} />}
               </div>
               <MagicButton
                 title={copied ? "Email is Copied!" : "Copy my email address"}

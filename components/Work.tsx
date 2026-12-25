@@ -1,6 +1,6 @@
 import React from "react";
 import { TracingBeam } from "./ui/TracingBeam";
-import { SparklesCore } from "./ui/Sparkles";
+import SparklesCore from "./ui/SparklesBackground";
 import { experiences } from "@/data";
 import { FaLocationDot } from "react-icons/fa6";
 

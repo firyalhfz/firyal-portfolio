@@ -3,6 +3,7 @@ import { FloatingNav } from "@/components/ui/FloatingNav";
 import Grid from "@/components/Grid";
 import RecentProjects from "@/components/RecentProjects";
 import Work from "@/components/Work";
+import Education from "@/components/Education";
 import Footer from "@/components/Footer";
 import { Services } from "@/components/Services";
 import { NavBar } from "@/components/Navbar";
@@ -15,7 +16,8 @@ export default function Home() {
         <Hero />
         <Grid />
         <RecentProjects />
-        {/* <Work /> */}
+        <Work />
+        <Education />
         <Services />
         <Footer />
       </div>
